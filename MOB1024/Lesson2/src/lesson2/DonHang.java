@@ -24,4 +24,6 @@ public class DonHang {
     public void setTrangThai(TrangThai trangThai){
         this.trangThai = trangThai;
     }
+    // Bài tập viết 1 phương thứ kiểm tra trang thái đơn hàng và hiển thị ra thời gian cần chờ
+    
 }
