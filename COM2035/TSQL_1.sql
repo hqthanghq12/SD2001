@@ -143,6 +143,7 @@ SELECT
     LUONG,
     IIF(LUONG >= 13000000, N'Lương cao', N'Lương trung bình') AS XepLoaiLuong
 FROM NHANVIEN;
+-- IIF (Điều kiện, Nếu dk dúng,  Ngược lại)
 -- IIF viết nhanh.
 -- Chỉ nên dùng với điều kiện đơn giản.
 -- CASE
@@ -156,7 +157,7 @@ SELECT
         ELSE N'Khác'
     END AS XungHo
 FROM NHANVIEN;
--- Searched CASE theo lương
+-- Searched CASE theo lương 
 SELECT 
     MANV,
     TENNV,
@@ -229,13 +230,14 @@ BEGIN
 END
 PRINT N'Tổng số chẵn từ 1 đến 10, bỏ số 4 là: ' + CAST(@tong AS VARCHAR(10));
 -- BREAK
-WHILE @n <= 10
+DECLARE @b INT = 1;
+WHILE @b <= 10
 BEGIN
-    IF @n = 6
+    IF @b = 6
         BREAK;
 
-    PRINT @n;
-    SET @n = @n + 1;
+    PRINT @b;
+    SET @b = @b + 1;
 END
 -- trong SQL thực tế, ưu tiên xử lý theo tập dữ liệu hơn là vòng lặp.
 -- WHILE dùng khi cần mô phỏng thuật toán hoặc xử lý từng bước.
