@@ -64,6 +64,19 @@ public class Main {
         } catch (IOException e) {
             System.out.println("Loi doc file: "+e.getMessage());
         }
+        // Ghi đối tượng
+        // Tạo service xử lý file
+        StudentFileService service = new StudentFileService();
+        // Tạo đối tượng
+        Student st = new Student(1, "Nguyen Van C", 8.5);
+        // Ghi đối tượng vào file
+        service.writeStudent(st, "student.csv");
+        // Đọc dữ liệu
+        Student result = service.readStudent("student.csv");
+        // Hiển dữ liệu đã đọc
+        if(result != null){
+            System.out.println(result);
+        }
     }
     
 }
